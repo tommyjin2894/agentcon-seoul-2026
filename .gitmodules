@@ -1,0 +1,9 @@
+[submodule "tommy-bot"]
+	path = tommy-bot
+	url = https://github.com/tommyjin2894/copperhead-bot.git
+[submodule "copperhead-server"]
+	path = copperhead-server
+	url = https://github.com/revodavid/copperhead-server.git
+[submodule "copilot-cli-for-beginners"]
+	path = copilot-cli-for-beginners
+	url = https://github.com/github/copilot-cli-for-beginners
