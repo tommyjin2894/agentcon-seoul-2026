@@ -10,7 +10,7 @@ AgentCon Seoul에서 진행된 **CopperHead Snake AI Bot Tournament**에서 우�
 
 | Directory | Description |
 |-----------|-------------|
-| [tommy-bot](tommy-bot/) | 우승 봇 - 5가지 전략 기반 적응형 AI |
+| [tommy-bot](https://github.com/tommyjin2894/tommy-bot/tree/4fd45a70d180fbbc95de484e1c1a270c9090a5aa) | 우승 봇 - 5가지 전략 기반 적응형 AI |
 | [copperhead-server](copperhead-server/) | CopperHead 게임 서버 (레퍼런스) |
 | [copilot-cli-for-beginners](copilot-cli-for-beginners/) | GitHub Copilot CLI 워크숍 자료 |
 
